@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuka Honey Product Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="nav-toggle" id="navToggle">☰</div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#">Which Manuka is for me?</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">Explore</a></li>
+            </ul>
+        </nav>
+        <div class="logo">NEW ZEALAND HONEY CO.</div>
+        <nav class="user-nav">
+            <ul>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Rewards</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="icons">
+            <span class="icon">👤</span>
+            <span class="icon">🔍</span>
+            <span class="icon">🛒</span>
+        </div>
+    </header>
+
+    <main class="product-page">
+        <div class="product-hero-section">
+            <div class="product-images-column">
+                <div class="product-carousel" id="mobileCarousel">
+                    <span class="arrow left-arrow" id="carouselLeft">❮</span>
+                    <img src="https://via.placeholder.com/400x400/f7a01d/ffffff" alt="Manuka Honey Jar" class="product-image" id="mainImage">
+                    <span class="arrow right-arrow" id="carouselRight">❯</span>
+                </div>
+                <div class="product-thumbnail-gallery" id="thumbnailGallery">
+                    <img src="https://via.placeholder.com/150x150/f7a01d/ffffff" alt="Thumb 1" class="thumbnail active" data-image-url="https://via.placeholder.com/400x400/f7a01d/ffffff">
+                    <img src="https://via.placeholder.com/150x150/5d2666/ffffff" alt="Thumb 2" class="thumbnail" data-image-url="https://via.placeholder.com/400x400/5d2666/ffffff">
+                    <img src="https://via.placeholder.com/150x150/f7a01d/000000" alt="Thumb 3" class="thumbnail" data-image-url="https://via.placeholder.com/400x400/f7a01d/000000">
+                    <img src="https://via.placeholder.com/150x150/5d2666/000000" alt="Thumb 4" class="thumbnail" data-image-url="https://via.placeholder.com/400x400/5d2666/000000">
+                </div>
+            </div>
+
+            <div class="product-details-column">
+                <h1 class="product-title">Manuka Honey<br>UMF™ 24+<br>MGO 1122+</h1>
+                <div class="info-link">
+                    <span class="info-icon">ⓘ</span>
+                    <a href="#">What is UMF and MGO?</a>
+                </div>
+                
+                <div class="product-description">
+                    <div class="ratings">★★★★★ <span>(825 REVIEWS)</span></div>
+                    <p>For those times in life when quality comes first. This pure UMF™ 24+ Manuka Honey is powerfully active, sourced from wild and rugged locations around Aotearoa, New Zealand. It's great for almost all uses...</p>
+                    <div class="certifications">
+                        <img src="https://via.placeholder.com/50/f7a01d" alt="Certification 1">
+                        <img src="https://via.placeholder.com/50/5d2666" alt="Certification 2">
+                        <img src="https://via.placeholder.com/50/f7a01d" alt="Certification 3">
+                    </div>
+                </div>
+
+                <div class="product-options">
+                    <div class="option-group">
+                        <label>SIZE (SELECT ONE)</label>
+                        <div class="option-buttons size-options">
+                            <button class="option-btn active">Variant: 125g</button>
+                            <button class="option-btn">250g</button>
+                        </div>
+                    </div>
+                    <div class="option-group">
+                        <label>PAYMENT OPTIONS (SELECT ONE)</label>
+                        <div class="option-buttons payment-options">
+                            <button class="option-btn active">One-time purchase</button>
+                            <button class="option-btn">Subscribe & save 20%</button>
+                        </div>
+                    </div>
+                    <button class="add-to-cart-btn">ADD TO CART</button>
+                </div>
+
+                <div class="collapsible-info-card" id="collapsibleCard">
+                    <div class="info-item">
+                        <h3>UMF</h3>
+                        <p>UMF is the strength and purity rating of Manuka honey...</p>
+                        <div class="rating-scale">...</div>
+                    </div>
+                    <div class="info-item">
+                        <h3>MGO</h3>
+                        <p>MGO is the key natural compound that gives Manuka honey...</p>
+                        <div class="rating-scale">...</div>
+                    </div>
+                    <button class="close-btn" id="closeButton">Close</button>
+                </div>
+            </div>
+        </div>
+
+        <section class="additional-info">
+            <div class="delivery-info">...</div>
+            <div class="afterpay-info">...</div>
+            <div class="umf-scale-slider">
+                <label>UMF™ SCALE</label>
+                <input type="range" min="10" max="30" value="24">
+            </div>
+            <div class="taste-profile-slider">
+                <label>TASTE PROFILE</label>
+                <input type="range" min="0" max="100" value="50">
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

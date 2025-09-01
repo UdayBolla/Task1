@@ -1,0 +1,278 @@
+/*
+    -------------------------------------------------
+    MOBILE-FIRST STYLES (< 768px)
+    -------------------------------------------------
+*/
+
+:root {
+    --primary-color: #f7a01d; /* Gold/orange color */
+    --text-color: #333;
+    --light-grey: #f4f4f4;
+    --dark-purple: #5d2666;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: var(--text-color);
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 1000;
+}
+
+.nav-toggle {
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.main-nav, .user-nav {
+    display: none; /* Hide desktop navigation on mobile */
+}
+
+.logo {
+    font-weight: bold;
+    text-align: center;
+}
+
+.icons {
+    display: flex;
+    gap: 1rem;
+}
+
+/* Main Product Section */
+.product-hero-section {
+    padding: 1rem;
+}
+
+.product-carousel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 2rem 0;
+}
+
+.product-image {
+    max-width: 80%;
+    height: auto;
+}
+
+.arrow {
+    position: absolute;
+    font-size: 2rem;
+    cursor: pointer;
+    color: var(--dark-purple);
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    padding: 0.5rem;
+    z-index: 10;
+}
+
+.left-arrow { left: 0.5rem; }
+.right-arrow { right: 0.5rem; }
+
+.product-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 0.5rem;
+}
+
+.info-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-color);
+    margin-bottom: 1.5rem;
+}
+
+.product-description {
+    display: none; /* Hidden on mobile */
+}
+
+/* Product Options */
+.product-options .option-group {
+    margin-bottom: 1.5rem;
+}
+
+.option-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+
+.option-btn {
+    flex: 1;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    background-color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.option-btn.active {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 5px var(--primary-color);
+}
+
+.add-to-cart-btn {
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--dark-purple);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* Collapsible Info Card */
+.collapsible-info-card {
+    background-color: var(--light-grey);
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-top: 1.5rem;
+    transition: all 0.3s ease-in-out;
+}
+
+.collapsible-info-card.collapsed {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0;
+}
+
+.close-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 1rem;
+    background: none;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Thumbnail Gallery */
+.product-thumbnail-gallery {
+    display: flex;
+    overflow-x: scroll;
+    padding: 1rem 0;
+    gap: 1rem;
+}
+
+.thumbnail {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+
+.thumbnail.active {
+    border-color: var(--primary-color);
+}
+
+/*
+    -------------------------------------------------
+    DESKTOP STYLES (> 1024px)
+    -------------------------------------------------
+*/
+
+@media (min-width: 1024px) {
+    
+    /* Header & Nav */
+    .header {
+        justify-content: space-between;
+        padding: 1rem 5rem;
+    }
+    .nav-toggle {
+        display: none; /* Hide hamburger menu */
+    }
+    .main-nav, .user-nav {
+        display: flex;
+    }
+    .main-nav ul, .user-nav ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        gap: 1.5rem;
+    }
+    .main-nav a, .user-nav a {
+        text-decoration: none;
+        color: var(--text-color);
+    }
+
+    /* Product Layout */
+    .product-page {
+        padding: 2rem 5rem;
+    }
+    .product-hero-section {
+        display: flex;
+        gap: 3rem;
+    }
+    
+    .product-images-column {
+        flex: 1; /* Left column takes 1 part of space */
+    }
+    .product-details-column {
+        flex: 1; /* Right column takes 1 part of space */
+    }
+    
+    .product-carousel {
+        display: none; /* Hide carousel on desktop */
+    }
+    
+    .product-thumbnail-gallery {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+        overflow-x: hidden;
+    }
+
+    .thumbnail {
+        width: 100%;
+        height: auto;
+    }
+
+    .product-description {
+        display: block; /* Show description on desktop */
+    }
+    
+    /* Collapsible Info Card becomes static content */
+    .collapsible-info-card {
+        background: none;
+        padding: 0;
+        margin: 2rem 0;
+        display: flex;
+        gap: 1rem;
+        max-height: fit-content;
+        overflow: visible;
+    }
+    .close-btn {
+        display: none; /* Hide close button */
+    }
+
+    /* Additional Info Sections */
+    .additional-info {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2rem;
+        margin-top: 3rem;
+    }
+    .delivery-info, .afterpay-info, .umf-scale-slider, .taste-profile-slider {
+        flex: 1;
+        min-width: 300px;
+    }
+}
